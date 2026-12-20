@@ -1,0 +1,14 @@
+interface:
+  display_name: Harbour 21
+  short_description: Plan Hinglish harbour shorts around the narration
+  default_prompt: Use $harbour-21 to turn my voiceover into a timed vertical shot list.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
+  
